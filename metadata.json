@@ -1,0 +1,17 @@
+{
+  "name": "ECU Library Management Pro",
+  "description": "Bilingual Arabic/English university library operations platform for catalog management, borrowing, students, reservations, overdue workflows, fines and payments, inventory audits, staff roles, reporting and Supabase-backed authentication/data.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "catalog-management",
+    "circulation",
+    "student-records",
+    "reservations",
+    "fines-and-payments",
+    "inventory-audits",
+    "reports-and-analytics",
+    "arabic-rtl",
+    "responsive-ui",
+    "supabase-auth"
+  ]
+}
